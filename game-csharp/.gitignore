@@ -1,0 +1,5 @@
+.godot/
+.mono/
+export/
+*.tmp
+*.csproj.user
