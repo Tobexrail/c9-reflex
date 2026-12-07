@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C9Reflex", "C9Reflex.csproj", "{51CB5924-F613-4249-9D0F-803389AA4ECD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{51CB5924-F613-4249-9D0F-803389AA4ECD}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
